@@ -4,6 +4,6 @@
   "type": "module",
   "exports": { ".": "./src/index.ts" },
   "scripts": { "typecheck": "tsc --noEmit", "test": "vitest run" },
-  "dependencies": { "zod": "^4.6.5" },
+  "dependencies": { "zod": "^4.6.7" },
   "devDependencies": { "typescript": "5.9.3", "vitest": "^5.0.2" }
 }
